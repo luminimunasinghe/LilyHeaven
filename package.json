@@ -1,0 +1,15 @@
+{
+  "name": "lily-heaven",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lily Heaven - online shop showcase (React + Express + MongoDB)",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently -n api,web -c magenta,cyan \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": { "concurrently": "^9.0.1" }
+}
