@@ -2,7 +2,7 @@
 # 1) send the bare domain to the shop
 # 2) map /lilyheaven/<file> to the real built files
     # 3) let React Router handle every other /lilyheaven/... page (e.g. /lilyheaven/shop, /lilyheaven/admin)
-    /                          /lilyheaven/          302
+    /                          /lilyheaven/          302!
     /lilyheaven/assets/*       /assets/:splat        200
     /lilyheaven/favicon.svg    /favicon.svg          200
     /lilyheaven/*              /index.html           200
